@@ -2283,6 +2283,40 @@
       "description": "Beautiful pink kochi dress with cheerma detailing ",
       "price_on_inquiry": true,
       "category": "Bridal"
+    },
+    {
+      "fabric": "velvet ",
+      "price": 380,
+      "galleryImages": [
+        "/uploads/img_5164.jpg"
+      ],
+      "name": "Purple Cheerma Dozi Dress",
+      "slug": "purple-cheerma-dozi-dress",
+      "maxQuantity": 1,
+      "colors": [
+        "Purple"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "department": "women",
+      "popularity": 100,
+      "careInstructions": [
+        "dry clean only"
+      ],
+      "tags": [
+        "cheerma",
+        "velvet",
+        "wide leg"
+      ],
+      "id": "purple-cheerma-dozi-dress",
+      "createdAt": "2026-12-18",
+      "image": "/uploads/img_5164.jpg",
+      "inventory": "available",
+      "description": "Purple velvet dress with cheerma detailing ",
+      "price_on_inquiry": false,
+      "category": "Party Wear",
+      "fitInfo": "Whats Included:\n- Dress\n- Wide-legged pants\n- Embroidered scarf"
     }
   ]
 }
