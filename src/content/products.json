@@ -2315,6 +2315,34 @@
       "price_on_inquiry": false,
       "category": "Party Wear",
       "fitInfo": "Whats Included:\n- Dress\n- Wide-legged pants\n- Embroidered scarf"
+    },
+    {
+      "fabric": "Lilimitten",
+      "price": 280,
+      "galleryImages": [
+        "/uploads/img_5181.jpg"
+      ],
+      "name": "Lilimitten Dress ",
+      "slug": "pink-lilimitten-cheerma-dozi-dress",
+      "colors": [
+        "Pink"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "department": "women",
+      "tags": [
+        "cheerma",
+        "lilimitten"
+      ],
+      "id": "pink-lilimitten-cheerma-dozi-dress",
+      "createdAt": "2026-12-18",
+      "image": "/uploads/img_5181.jpg",
+      "inventory": "available",
+      "description": "Beautiful lilimitten dress with cheerma detailing",
+      "price_on_inquiry": false,
+      "category": "Party Wear",
+      "fitInfo": "Whats Included:\n- Dress\n- Embroidered scarf"
     }
   ]
 }
