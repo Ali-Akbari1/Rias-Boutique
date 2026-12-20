@@ -432,7 +432,7 @@ const ProductDetails = () => {
             <div>
               <p className="mb-1 text-xs font-body uppercase tracking-[0.2em] text-gold">{product.category}</p>
               <h1 className="font-display text-4xl font-bold text-foreground">{product.name}</h1>
-              <p className="mt-3 text-lg font-body text-muted-foreground">{product.description}</p>
+              <p className="mt-3 whitespace-pre-line text-lg font-body text-muted-foreground">{product.description}</p>
             </div>
 
             <div className="flex flex-wrap items-center gap-3 text-sm">
