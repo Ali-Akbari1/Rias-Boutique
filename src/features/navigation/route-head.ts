@@ -69,6 +69,36 @@ const toAbsoluteUrl = (value: string) => {
 
 
 const normalizeDescription = (value: string) => value.replace(/\s+/g, " ").trim();
+
+// Style and garment words people search for. "Afghan" is inserted before the first one so
+// titles match queries like "afghan hazaragi dress" or "afghan bridal dress".
+const PRODUCT_KEYWORD_PATTERN =
+  /\b(bridal|hazaragi|cheerma|gulabatoon|banaras|barosha|kochi|kuchi|gulbakhmal|lilimitten|parantoban|chapan|silver|dress|suit|set)\b/i;
+
+export const buildProductSeoName = (product: Pick<Product, "name" | "category" | "department">) => {
+  // Drop CMS suffixes such as "(Pre-Order Only)" and duplicate counters like "... Dress 2".
+  let name = normalizeDescription(product.name)
+    .replace(/\s*\((?:pre-?order[^)]*)\)\s*/gi, " ")
+    .replace(/\s+\d+$/, "")
+    .trim();
+
+  if (product.category === "Bridal" && !/\bbridal\b/i.test(name)) {
+    name = /\bdress\b/i.test(name) ? name.replace(/\bdress\b/i, "Bridal Dress") : `${name} Bridal Dress`;
+  }
+
+  if (!/\bafghan\b/i.test(name)) {
+    const match = PRODUCT_KEYWORD_PATTERN.exec(name);
+    name = match
+      ? `${name.slice(0, match.index)}Afghan ${name.slice(match.index)}`
+      : `${name} Afghan Clothing`;
+  }
+
+  if (/\bparantoban\b/i.test(name) && !/\btunban\b/i.test(name)) {
+    name = `${name} (Perahan Tunban)`;
+  }
+
+  return name;
+};
 const toMetaDescription = (value: string) => {
   const normalized = normalizeDescription(value);
   if (!normalized) {
@@ -458,7 +488,7 @@ const getMetadataForCanonicalPath = (canonicalPath: string) => {
         toMetaDescription(product.description) ||
         `Shop ${normalizeDescription(product.name)} at Ria's Boutique.`;
       return {
-        title: `${normalizeDescription(product.name)} | Ria's Boutique`,
+        title: `${buildProductSeoName(product)} | Ria's Boutique`,
         description,
       };
     }
