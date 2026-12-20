@@ -1,5 +1,6 @@
 import { getStorePickupDetails } from "@/features/store/data/store-content";
 import { Link } from "react-router-dom";
+import { stylePagePath, stylePages } from "@/features/catalog/data/style-pages";
 
 const Footer = () => {
   const googleReviewsUrl =
@@ -49,7 +50,7 @@ const Footer = () => {
   return (
     <footer id="contact" className="bg-primary py-14 text-white sm:py-16">
       <div className="container mx-auto px-4 sm:px-6">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-12">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-12 lg:grid-cols-4">
           <div>
             <h3 className="mb-4 font-brand text-lg uppercase tracking-[0.2em] sm:text-xl">
               <span className="inline-block">R I A ' S</span>
@@ -92,6 +93,18 @@ const Footer = () => {
                   Contact
                 </Link>
               </li>
+            </ul>
+          </div>
+          <div className="text-left md:justify-self-center md:text-center">
+            <h4 className="mb-4 font-display text-lg font-semibold">Shop by Style</h4>
+            <ul className="space-y-2 font-body text-white/80">
+              {stylePages.map((page) => (
+                <li key={page.slug}>
+                  <Link to={stylePagePath(page)} className="transition-colors hover:text-white">
+                    {page.navLabel}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
           <div>

@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 const scriptDir = dirname(fileURLToPath(import.meta.url));
 const projectRoot = join(scriptDir, "..");
 const productsPath = join(projectRoot, "src", "content", "products.json");
+const stylePagesPath = join(projectRoot, "src", "content", "style-pages.json");
 const routeManifestPath = join(projectRoot, "src", "features", "navigation", "route-manifest.data.json");
 const outputPath = join(projectRoot, "public", "llms.txt");
 
@@ -102,6 +103,12 @@ const content = [
   `- [About](${siteUrl}/about): About the boutique`,
   `- [Location](${siteUrl}/location): Store address, hours, and directions`,
   `- [FAQ](${siteUrl}/faq): Sizing, shipping, returns, and ordering`,
+  "",
+  "## Shop by Style",
+  "",
+  ...(JSON.parse(readFileSync(stylePagesPath, "utf8")).styles ?? []).map(
+    (page) => `- [${page.navLabel}](${siteUrl}/${page.slug}): ${page.metaDescription}`,
+  ),
   "",
   ...productSections,
 ].join("\n");

@@ -12,6 +12,7 @@ import LaunchDiscountPopup from "@/features/home/components/LaunchDiscountPopup"
 import RouteMetadata from "@/features/navigation/components/RouteMetadata";
 import ScrollToTop from "@/features/navigation/components/ScrollToTop";
 import { resolveCanonicalPath } from "@/features/navigation/route-manifest";
+import { stylePagePath, stylePages } from "@/features/catalog/data/style-pages";
 import { isCheckoutEnabled } from "@/lib/checkout";
 import PageSkeleton from "@/shared/ui/page-skeleton";
 
@@ -27,6 +28,7 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
 const FaqPage = lazy(() => import("./pages/FaqPage"));
 const LocationPage = lazy(() => import("./pages/LocationPage"));
+const StylePage = lazy(() => import("./pages/StylePage"));
 
 const AnalyticsTracker = () => {
   const location = useLocation();
@@ -70,6 +72,9 @@ const App = () => {
                     <Route path="/faq" element={<FaqPage />} />
                     <Route path="/location" element={<LocationPage />} />
                     <Route path="/products/:productId" element={<ProductDetails />} />
+                    {stylePages.map((page) => (
+                      <Route key={page.slug} path={stylePagePath(page)} element={<StylePage page={page} />} />
+                    ))}
                     <Route
                       path="/checkout"
                       element={checkoutEnabled ? <Checkout /> : <Navigate to="/" replace />}
