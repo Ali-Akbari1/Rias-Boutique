@@ -3,6 +3,7 @@
 import { buildRouteHead, type RouteHead } from "@/features/navigation/route-head";
 import { COLLECTION_DEPARTMENTS, UTILITY_ROUTE_ENTRIES } from "@/features/navigation/route-manifest";
 import { products, type Product } from "@/features/catalog/data/products";
+import { getStylePageByPath, getStyleProducts, stylePagePath, stylePages } from "@/features/catalog/data/style-pages";
 
 export { buildRouteHead };
 export type { RouteHead };
@@ -21,6 +22,9 @@ export const getPrerenderPaths = (): string[] => {
   const paths = new Set<string>(UTILITY_ROUTE_ENTRIES.map((route) => route.path));
   for (const department of COLLECTION_DEPARTMENTS) {
     paths.add(`/collection/${department}`);
+  }
+  for (const page of stylePages) {
+    paths.add(stylePagePath(page));
   }
   for (const product of products) {
     paths.add(productPath(product));
@@ -41,15 +45,28 @@ const renderProductLinks = (items: Product[]) =>
         )
         .join("")}</ul>`;
 
-const siteNav = `<nav aria-label="Site"><a href="/">Home</a> | <a href="/collection/women">Women</a> | <a href="/collection/men">Men</a> | <a href="/collection/jewelry">Jewelry</a> | <a href="/about">About</a> | <a href="/location">Location</a> | <a href="/faq">FAQ</a></nav>`;
+const siteNav = `<nav aria-label="Site"><a href="/">Home</a> | <a href="/collection/women">Women</a> | <a href="/collection/men">Men</a> | <a href="/collection/jewelry">Jewelry</a> | ${stylePages
+  .map((page) => `<a href="${stylePagePath(page)}">${escapeHtml(page.navLabel)}</a> | `)
+  .join("")}<a href="/about">About</a> | <a href="/location">Location</a> | <a href="/faq">FAQ</a></nav>`;
 
 // Plain-HTML version of the page for crawlers that do not execute JavaScript. React replaces
 // it on mount (createRoot().render), so it mirrors what users see rather than hiding anything.
 export const renderFallbackBody = (head: RouteHead) => {
   const parts: string[] = [siteNav];
   const { canonicalPath, product } = head;
+  const stylePage = getStylePageByPath(canonicalPath);
 
-  if (product) {
+  if (stylePage) {
+    parts.push(
+      `<h1>${escapeHtml(stylePage.heading)}</h1>`,
+      ...stylePage.intro.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`),
+      renderProductLinks(getStyleProducts(stylePage)),
+      `<h2>${escapeHtml(stylePage.detailsHeading)}</h2>`,
+      ...stylePage.details.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`),
+      "<h2>Frequently Asked Questions</h2>",
+      ...stylePage.faqs.map((faq) => `<h3>${escapeHtml(faq.question)}</h3><p>${escapeHtml(faq.answer)}</p>`),
+    );
+  } else if (product) {
     parts.push(
       `<h1>${escapeHtml(product.name)}</h1>`,
       `<img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" width="480" loading="eager" />`,

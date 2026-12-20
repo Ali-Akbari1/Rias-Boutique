@@ -7,6 +7,7 @@ const projectRoot = join(scriptDir, "..");
 const productsPath = join(projectRoot, "src", "content", "products.json");
 const routeManifestPath = join(projectRoot, "src", "features", "navigation", "route-manifest.data.json");
 const sitemapPath = join(projectRoot, "public", "sitemap.xml");
+const stylePagesPath = join(projectRoot, "src", "content", "style-pages.json");
 const routeManifest = JSON.parse(readFileSync(routeManifestPath, "utf8"));
 const siteUrl = (process.env.SITE_URL ?? routeManifest.siteUrl ?? "https://www.riasboutique.com").replace(/\/+$/, "");
 
@@ -71,7 +72,14 @@ const productRoutes = [...productMap.values()].map((product) => ({
   lastmod: product.createdAt ?? undefined,
 }));
 
-const allRoutes = [...utilityRoutes, ...collectionRoutes, ...productRoutes];
+const stylePages = JSON.parse(readFileSync(stylePagesPath, "utf8")).styles ?? [];
+const styleRoutes = stylePages.map((page) => ({
+  path: `/${encodeURIComponent(String(page.slug).trim())}`,
+  changefreq: "weekly",
+  priority: "0.9",
+}));
+
+const allRoutes = [...utilityRoutes, ...collectionRoutes, ...styleRoutes, ...productRoutes];
 
 const urlNodes = allRoutes
   .map((route) => {
