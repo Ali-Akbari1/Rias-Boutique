@@ -301,7 +301,7 @@
       "fabric": "Banaras",
       "price": 1,
       "galleryImages": [
-        "/uploads/5adac91d-aa0c-4cba-bdfd-f741193aac06.webp",
+        "/uploads/naz-dress-1.webp",
         "/uploads/bridal-green-banaras-dress-pre-order-only-1.webp",
         "/uploads/bridal-green-banaras-dress-pre-order-only-2.webp"
       ],
@@ -327,7 +327,7 @@
       ],
       "id": "Naz-dress-2-layer-cheerma-dress",
       "createdAt": "2026-02-19",
-      "image": "/uploads/5adac91d-aa0c-4cba-bdfd-f741193aac06.webp",
+      "image": "/uploads/naz-dress-1.webp",
       "inventory": "sold_out",
       "description": "Beautiful bridal green banaras dress with handmade 2 layer cheerma detailing.",
       "price_on_inquiry": true,
@@ -384,7 +384,7 @@
       "department": "women",
       "customerLooks": [
         {
-          "image": "/uploads/screenshot-2026-10-25-at-4.59.47 pm.png",
+          "image": "/uploads/red-bridal-cheerma-dozi-dress-customer-look-1.png",
           "instagramUrl": "https://www.instagram.com/p/DJXv3n8S4K4/?utm_source=ig_web_copy_link&dlrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA=="
         }
       ],
@@ -483,7 +483,7 @@
     {
       "price": 115,
       "galleryImages": [
-        "/uploads/img_1801.webp",
+        "/uploads/men-s-black-and-gold-parantoban-1.webp",
         "/uploads/size-chart-mens-final-ria-s-boutique.webp"
       ],
       "name": "Men's Black and Gold Parantoban",
@@ -507,7 +507,7 @@
       ],
       "id": "men-black-gold",
       "createdAt": "2026-02-24",
-      "image": "/uploads/img_1801.webp",
+      "image": "/uploads/men-s-black-and-gold-parantoban-1.webp",
       "inventory": "available",
       "description": "Machine-made black men's parantoban with gold embroidery. ",
       "category": "Machine Made",
@@ -877,10 +877,10 @@
       "fabric": "Banaras",
       "price": 550,
       "galleryImages": [
-        "/uploads/img_1327.webp",
-        "/uploads/img_1328.webp",
-        "/uploads/img_1329.webp",
-        "/uploads/img_1330.webp"
+        "/uploads/blue-banaras-bridal-dress-1.webp",
+        "/uploads/blue-banaras-bridal-dress-2.webp",
+        "/uploads/blue-banaras-bridal-dress-3.webp",
+        "/uploads/blue-banaras-bridal-dress-4.webp"
       ],
       "name": "Blue Banaras Bridal Dress",
       "slug": "blue-banaras-dress",
@@ -894,7 +894,7 @@
       "department": "women",
       "id": "blue-banaras-dress",
       "createdAt": "2026-04-04",
-      "image": "/uploads/img_1327.webp",
+      "image": "/uploads/blue-banaras-bridal-dress-1.webp",
       "inventory": "sold_out",
       "description": "Beautiful long blue banaras bridal dress",
       "category": "Bridal",
@@ -904,9 +904,9 @@
       "fabric": "Velvet ",
       "price": 400,
       "galleryImages": [
-        "/uploads/img_1403.webp",
-        "/uploads/img_1417-2.webp",
-        "/uploads/img_1419.webp"
+        "/uploads/lilac-gulabatoon-dress-1.webp",
+        "/uploads/lilac-gulabatoon-dress-2.webp",
+        "/uploads/lilac-gulabatoon-dress-3.webp"
       ],
       "name": "Lilac Gulabatoon Dress",
       "slug": "Lilac-purple-gulabatoon dress",
@@ -920,7 +920,7 @@
       "department": "women",
       "id": "Lilac-purple-gulabatoon dress",
       "createdAt": "2026-04-04",
-      "image": "/uploads/img_1403.webp",
+      "image": "/uploads/lilac-gulabatoon-dress-1.webp",
       "inventory": "available",
       "description": "Long lilac dress with gulabatoon detailing. ",
       "category": "Party Wear",
@@ -930,8 +930,8 @@
       "fabric": "Barosha ",
       "price": 350,
       "galleryImages": [
-        "/uploads/img_1383.webp",
-        "/uploads/img_1395.webp"
+        "/uploads/lilac-barosha-dress-1.webp",
+        "/uploads/lilac-barosha-dress-2.webp"
       ],
       "name": "Lilac Barosha Dress ",
       "slug": "barosha-purple-shortdress",
@@ -951,7 +951,7 @@
       ],
       "id": "barosha-purple-shortdress",
       "createdAt": "2026-04-04",
-      "image": "/uploads/img_1383.webp",
+      "image": "/uploads/lilac-barosha-dress-1.webp",
       "inventory": "sold_out",
       "description": "Lilac barosha short dress with mirror work.",
       "category": "Party Wear",
@@ -959,7 +959,7 @@
     },
     {
       "galleryImages": [
-        "/uploads/img_1497.webp"
+        "/uploads/bridal-2-layer-925-set-1.webp"
       ],
       "name": "Bridal 2-Layer 925 Set ",
       "slug": "mashadi-bridal-2layer-set",
@@ -971,7 +971,7 @@
       ],
       "id": "mashadi-bridal-2layer-set",
       "createdAt": "2026-04-12",
-      "image": "/uploads/img_1497.webp",
+      "image": "/uploads/bridal-2-layer-925-set-1.webp",
       "inventory": "available",
       "description": "Bridal 2 Layer 925 (Noqrah Set)",
       "price_on_inquiry": true,
@@ -982,8 +982,8 @@
       "fabric": "Banaras",
       "price": 450,
       "galleryImages": [
-        "/uploads/img_1528.webp",
-        "/uploads/img_1531.webp"
+        "/uploads/dual-colour-banaras-pink-dress-1.webp",
+        "/uploads/dual-colour-banaras-pink-dress-2.webp"
       ],
       "name": "Dual Colour Banaras Pink Dress",
       "slug": "dual-color-banaras-pink-dress",
@@ -1003,7 +1003,7 @@
       ],
       "id": "dual-color-banaras-pink-dress",
       "createdAt": "2026-04-14",
-      "image": "/uploads/img_1528.webp",
+      "image": "/uploads/dual-colour-banaras-pink-dress-1.webp",
       "inventory": "sold_out",
       "description": "Pink dual-colour short banaras dress. ",
       "price_on_inquiry": false,
@@ -1014,8 +1014,8 @@
       "fabric": "Banaras",
       "price": 450,
       "galleryImages": [
-        "/uploads/img_1564.webp",
-        "/uploads/img_1567.webp"
+        "/uploads/dual-colour-short-banaras-dress-1.webp",
+        "/uploads/dual-colour-short-banaras-dress-2.webp"
       ],
       "name": "Dual Colour Short Banaras Dress",
       "slug": "dual-colour-short-banaras-blue-dress",
@@ -1032,7 +1032,7 @@
       ],
       "id": "dual-colour-short-banaras-blue-dress",
       "createdAt": "2026-04-14",
-      "image": "/uploads/img_1564.webp",
+      "image": "/uploads/dual-colour-short-banaras-dress-1.webp",
       "inventory": "sold_out",
       "description": "Dual colour short dress with beautiful shawl. ",
       "price_on_inquiry": false,
@@ -1043,9 +1043,9 @@
       "fabric": "Crushed Velvet",
       "price": 380,
       "galleryImages": [
-        "/uploads/img_4098.webp",
-        "/uploads/img_4100.webp",
-        "/uploads/img_4101.webp"
+        "/uploads/white-gulabatoon-short-dress-1.webp",
+        "/uploads/white-gulabatoon-short-dress-2.webp",
+        "/uploads/white-gulabatoon-short-dress-3.webp"
       ],
       "name": "White Gulabatoon Short Dress",
       "slug": "white-gulabatoon-short-dress",
@@ -1065,7 +1065,7 @@
       ],
       "id": "white-gulabatoon-short-dress",
       "createdAt": "2026-09-14",
-      "image": "/uploads/img_4098.webp",
+      "image": "/uploads/white-gulabatoon-short-dress-1.webp",
       "inventory": "sold_out",
       "description": "Beautiful white dress with gulabatoon detailing and wide-legged pants. ",
       "price_on_inquiry": false,
@@ -1076,8 +1076,8 @@
       "fabric": "Barosha",
       "price": 380,
       "galleryImages": [
-        "/uploads/img_1420.webp",
-        "/uploads/img_1430.webp"
+        "/uploads/light-blue-barosha-dress-1.webp",
+        "/uploads/light-blue-barosha-dress-2.webp"
       ],
       "name": "Light Blue Barosha Dress",
       "slug": "barosha-wide-legged-pants",
@@ -1090,7 +1090,7 @@
       ],
       "id": "barosha-wide-legged-pants",
       "createdAt": "2026-04-16",
-      "image": "/uploads/img_1420.webp",
+      "image": "/uploads/light-blue-barosha-dress-1.webp",
       "inventory": "sold_out",
       "description": "Light blue barosha dress with wide-legged pants.",
       "price_on_inquiry": false,
@@ -1100,10 +1100,10 @@
     {
       "fabric": "Banaras",
       "galleryImages": [
-        "/uploads/chatgpt-image-apr-28-2026-01_11_12-pm.webp",
-        "/uploads/chatgpt-image-apr-28-2026-02_14_42-pm.webp",
-        "/uploads/img_3016.webp",
-        "/uploads/img_3019.webp"
+        "/uploads/bridal-2-layer-cheerma-dozi-dress-1.webp",
+        "/uploads/bridal-2-layer-cheerma-dozi-dress-2.webp",
+        "/uploads/bridal-2-layer-cheerma-dozi-dress-3.webp",
+        "/uploads/bridal-2-layer-cheerma-dozi-dress-4.webp"
       ],
       "name": "Bridal 2 Layer Cheerma Dozi Dress",
       "slug": "bridal-2-layer-long-cheerma-dozi-dress",
@@ -1118,7 +1118,7 @@
       "department": "women",
       "customerLooks": [
         {
-          "image": "/uploads/screenshot-2026-10-25-at-5.11.52 pm.png",
+          "image": "/uploads/bridal-2-layer-cheerma-dozi-dress-customer-look-1.png",
           "instagramUrl": "https://www.instagram.com/reel/DRKN7dlAJtI/?utm_source=ig_web_copy_link&obrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA=="
         }
       ],
@@ -1131,7 +1131,7 @@
       ],
       "id": "bridal-2-layer-long-cheerma-dozi-dress",
       "createdAt": "2026-04-28",
-      "image": "/uploads/chatgpt-image-apr-28-2026-01_11_12-pm.webp",
+      "image": "/uploads/bridal-2-layer-cheerma-dozi-dress-1.webp",
       "inventory": "sold_out",
       "description": "Beautiful long bridal green dress with handmade cheerma dozi work. ",
       "price_on_inquiry": true,
@@ -1142,8 +1142,8 @@
       "fabric": "Velvet",
       "price": 250,
       "galleryImages": [
-        "/uploads/img_1768.webp",
-        "/uploads/img_1765.webp"
+        "/uploads/burgundy-3-piece-suit-1.webp",
+        "/uploads/burgundy-3-piece-suit-2.webp"
       ],
       "name": "Burgundy 3 Piece Suit",
       "slug": "burgundy-punjabi-3-piece-suit",
@@ -1165,7 +1165,7 @@
       ],
       "id": "burgundy-punjabi-3-piece-suit",
       "createdAt": "2026-04-28",
-      "image": "/uploads/img_1768.webp",
+      "image": "/uploads/burgundy-3-piece-suit-1.webp",
       "inventory": "available",
       "description": "3 piece velvet suit with gulabatoon detailing",
       "price_on_inquiry": false,
@@ -1176,7 +1176,7 @@
       "fabric": "*Mirror work is handmade",
       "price": 225,
       "galleryImages": [
-        "/uploads/img_1799.webp",
+        "/uploads/mens-black-handmade-parantoban-1.webp",
         "/uploads/size-chart-mens-final-ria-s-boutique.webp"
       ],
       "name": "Mens Black Handmade Parantoban",
@@ -1199,7 +1199,7 @@
       ],
       "id": "Handmade-black-parantoban",
       "createdAt": "2026-05-04",
-      "image": "/uploads/img_1799.webp",
+      "image": "/uploads/mens-black-handmade-parantoban-1.webp",
       "inventory": "available",
       "description": "Handmade men's black parantoban with silver embroidery and mirror work.",
       "price_on_inquiry": false,
@@ -1209,8 +1209,8 @@
     {
       "price": 115,
       "galleryImages": [
-        "/uploads/img_2031.webp",
-        "/uploads/img_2027.webp",
+        "/uploads/collared-mens-embroidered-parantoban-1.webp",
+        "/uploads/collared-mens-embroidered-parantoban-2.webp",
         "/uploads/size-chart-mens-final-ria-s-boutique.webp"
       ],
       "name": "Collared Mens Embroidered Parantoban ",
@@ -1234,7 +1234,7 @@
       ],
       "id": "collared-mens-white-parantoban ",
       "createdAt": "2026-05-05",
-      "image": "/uploads/img_2031.webp",
+      "image": "/uploads/collared-mens-embroidered-parantoban-1.webp",
       "inventory": "available",
       "description": "Collared white mens parantoban with embroidery. ",
       "price_on_inquiry": false,
@@ -1245,8 +1245,8 @@
       "fabric": "Velvet",
       "price": 350,
       "galleryImages": [
-        "/uploads/chatgpt-image-may-12-2026-01_22_07-pm.webp",
-        "/uploads/img_1708.webp"
+        "/uploads/red-cheerma-dozi-dress-1.webp",
+        "/uploads/red-cheerma-dozi-dress-2.webp"
       ],
       "name": "Red Cheerma Dozi Dress",
       "slug": "red-cheerma-dozi-dress",
@@ -1266,7 +1266,7 @@
       ],
       "id": "red-cheerma-dozi-dress",
       "createdAt": "2026-05-12",
-      "image": "/uploads/chatgpt-image-may-12-2026-01_22_07-pm.webp",
+      "image": "/uploads/red-cheerma-dozi-dress-1.webp",
       "inventory": "sold_out",
       "description": "Beautiful red velvet dress with handmade cheerma dozi detailing and wide-legged pants.",
       "price_on_inquiry": false,
@@ -1277,8 +1277,8 @@
       "fabric": "Lilimitten",
       "price": 280,
       "galleryImages": [
-        "/uploads/img_1750.webp",
-        "/uploads/img_1749.webp"
+        "/uploads/lilimitten-short-dress-1.webp",
+        "/uploads/lilimitten-short-dress-2.webp"
       ],
       "name": "Lilimitten Short Dress",
       "slug": "Lilimitten-beige-short-dress",
@@ -1298,7 +1298,7 @@
       ],
       "id": "Lilimitten-beige-short-dress",
       "createdAt": "2026-05-12",
-      "image": "/uploads/img_1750.webp",
+      "image": "/uploads/lilimitten-short-dress-1.webp",
       "inventory": "sold_out",
       "description": "Short Lilimitten dress",
       "price_on_inquiry": false,
@@ -1309,7 +1309,7 @@
       "fabric": "Lilimitten",
       "price": 280,
       "galleryImages": [
-        "/uploads/img_1759.webp"
+        "/uploads/lilimitten-green-short-dress-1.webp"
       ],
       "name": "Lilimitten Green Short Dress",
       "slug": "lilimitten-short-dress-green",
@@ -1328,7 +1328,7 @@
       ],
       "id": "lilimitten-short-dress-green",
       "createdAt": "2026-07-22",
-      "image": "/uploads/img_1759.webp",
+      "image": "/uploads/lilimitten-green-short-dress-1.webp",
       "inventory": "sold_out",
       "description": "Short Lilimitten dress in green",
       "price_on_inquiry": false,
@@ -1338,8 +1338,8 @@
     {
       "price": 115,
       "galleryImages": [
-        "/uploads/img_2024.webp",
-        "/uploads/img_2018.webp",
+        "/uploads/dual-coloured-men-s-parantoban-1.webp",
+        "/uploads/dual-coloured-men-s-parantoban-2.webp",
         "/uploads/size-chart-mens-final-ria-s-boutique.webp"
       ],
       "name": "Dual Coloured Men's Parantoban",
@@ -1361,7 +1361,7 @@
       ],
       "id": "dual-coloured-mens-parantoban",
       "createdAt": "2026-05-12",
-      "image": "/uploads/img_2024.webp",
+      "image": "/uploads/dual-coloured-men-s-parantoban-1.webp",
       "inventory": "sold_out",
       "description": "Dual-coloured men's parantoban",
       "price_on_inquiry": false,
@@ -1372,8 +1372,8 @@
       "fabric": "Thick Georgette",
       "price": 180,
       "galleryImages": [
-        "/uploads/img_2103.webp",
-        "/uploads/img_2108.webp"
+        "/uploads/white-hazaragi-dress-1.webp",
+        "/uploads/white-hazaragi-dress-2.webp"
       ],
       "name": "White Hazaragi Dress",
       "slug": "white-on-white-hazaragi-dress",
@@ -1393,7 +1393,7 @@
       ],
       "id": "white-on-white-hazaragi-dress",
       "createdAt": "2026-05-12",
-      "image": "/uploads/img_2103.webp",
+      "image": "/uploads/white-hazaragi-dress-1.webp",
       "inventory": "sold_out",
       "description": "White hazaragi dress with white embroidery. ",
       "price_on_inquiry": false,
@@ -1404,8 +1404,8 @@
       "fabric": "Thick Georgette",
       "price": 250,
       "galleryImages": [
-        "/uploads/img_2145.webp",
-        "/uploads/img_2141.webp"
+        "/uploads/blue-hazaragi-dress-1.webp",
+        "/uploads/blue-hazaragi-dress-2.webp"
       ],
       "name": "Blue Hazaragi Dress ",
       "slug": "blue-long-hazaragi-dress",
@@ -1422,7 +1422,7 @@
       ],
       "id": "blue-long-hazaragi-dress",
       "createdAt": "2026-05-12",
-      "image": "/uploads/img_2145.webp",
+      "image": "/uploads/blue-hazaragi-dress-1.webp",
       "inventory": "sold_out",
       "description": "Long blue hazaragi dress",
       "price_on_inquiry": false,
@@ -1433,8 +1433,8 @@
       "fabric": "Shawl (marina) fabric",
       "price": 400,
       "galleryImages": [
-        "/uploads/img_2224.webp",
-        "/uploads/img_2226.webp"
+        "/uploads/handmade-hazaragi-dress-5.webp",
+        "/uploads/handmade-hazaragi-dress-6.webp"
       ],
       "name": "Handmade Hazaragi Dress",
       "slug": "handmade-purple-hazaragi-dress",
@@ -1455,7 +1455,7 @@
       ],
       "id": "handmade-purple-hazaragi-dress",
       "createdAt": "2026-05-13",
-      "image": "/uploads/img_2224.webp",
+      "image": "/uploads/handmade-hazaragi-dress-5.webp",
       "inventory": "sold_out",
       "description": "Beautiful purple Hazaragi dress with handmade mirror work. ",
       "price_on_inquiry": false,
@@ -1466,8 +1466,8 @@
       "fabric": "Shawl (marina) fabric",
       "price": 400,
       "galleryImages": [
-        "/uploads/img_2206.webp",
-        "/uploads/img_2214.webp"
+        "/uploads/handmade-hazaragi-dress-7.webp",
+        "/uploads/handmade-hazaragi-dress-8.webp"
       ],
       "name": "Handmade Hazaragi Dress",
       "slug": "handmade-hazaragi-dress-green",
@@ -1488,7 +1488,7 @@
       ],
       "id": "handmade-hazaragi-dress-green",
       "createdAt": "2026-05-13",
-      "image": "/uploads/img_2206.webp",
+      "image": "/uploads/handmade-hazaragi-dress-7.webp",
       "inventory": "sold_out",
       "description": "Beautiful handmade Hazaragi dress. ",
       "price_on_inquiry": false,
@@ -1499,8 +1499,8 @@
       "fabric": "Banaras",
       "price": 350,
       "galleryImages": [
-        "/uploads/img_2164.webp",
-        "/uploads/img_2160.webp"
+        "/uploads/green-banaras-short-dress-1.webp",
+        "/uploads/green-banaras-short-dress-2.webp"
       ],
       "name": "Green Banaras Short Dress",
       "slug": "green-banaras-short-dress",
@@ -1517,7 +1517,7 @@
       ],
       "id": "green-banaras-short-dress",
       "createdAt": "2026-07-22",
-      "image": "/uploads/img_2164.webp",
+      "image": "/uploads/green-banaras-short-dress-1.webp",
       "inventory": "sold_out",
       "description": "Beautiful green banaras dress with cheerma detailing. ",
       "price_on_inquiry": false,
@@ -1528,9 +1528,9 @@
       "fabric": "Crushed Velvet",
       "price": 280,
       "galleryImages": [
-        "/uploads/img_2326.webp",
-        "/uploads/img_2320.webp",
-        "/uploads/img_2318.webp"
+        "/uploads/emerald-green-long-dress-1.webp",
+        "/uploads/emerald-green-long-dress-2.webp",
+        "/uploads/emerald-green-long-dress-3.webp"
       ],
       "name": "Emerald Green Long Dress",
       "slug": "emerald-green-cheerma-dozi-long-dress",
@@ -1549,7 +1549,7 @@
       ],
       "id": "emerald-green-cheerma-dozi-long-dress",
       "createdAt": "2026-05-14",
-      "image": "/uploads/img_2326.webp",
+      "image": "/uploads/emerald-green-long-dress-1.webp",
       "inventory": "sold_out",
       "description": "Beautiful emerald green crushed velvet dress with cheerma detailing. ",
       "price_on_inquiry": false,
@@ -1559,8 +1559,8 @@
     {
       "price": 115,
       "galleryImages": [
-        "/uploads/img_0786-2.webp",
-        "/uploads/img_0787-2.webp",
+        "/uploads/black-mens-parantoban-1.webp",
+        "/uploads/black-mens-parantoban-2.webp",
         "/uploads/size-chart-mens-final-ria-s-boutique.webp"
       ],
       "name": "Black Mens Parantoban ",
@@ -1582,7 +1582,7 @@
       ],
       "id": "black-parantoban-mens-2",
       "createdAt": "2026-06-11",
-      "image": "/uploads/img_0786-2.webp",
+      "image": "/uploads/black-mens-parantoban-1.webp",
       "inventory": "available",
       "description": "Black mens parantoban with gold embroidery. ",
       "price_on_inquiry": false,
@@ -1592,8 +1592,8 @@
     {
       "price": 115,
       "galleryImages": [
-        "/uploads/img_2379.webp",
-        "/uploads/img_2384-2.webp",
+        "/uploads/grey-mens-parantoban-1.webp",
+        "/uploads/grey-mens-parantoban-2.webp",
         "/uploads/size-chart-mens-final-ria-s-boutique.webp"
       ],
       "name": "Grey Mens Parantoban ",
@@ -1612,7 +1612,7 @@
       ],
       "id": "machine-made-grey-mens-parantoban-white-embroidery",
       "createdAt": "2026-06-01",
-      "image": "/uploads/img_2379.webp",
+      "image": "/uploads/grey-mens-parantoban-1.webp",
       "inventory": "sold_out",
       "description": "Machine-made grey mens parantoban with white embroidery. ",
       "price_on_inquiry": false,
@@ -1622,7 +1622,7 @@
     {
       "price": 115,
       "galleryImages": [
-        "/uploads/img_2540-2.webp",
+        "/uploads/men-s-off-white-and-gold-parantoban-3.webp",
         "/uploads/size-chart-mens-final-ria-s-boutique.webp"
       ],
       "name": "Men's Off-White and Gold Parantoban 2 ",
@@ -1644,7 +1644,7 @@
       ],
       "id": "mens-off-white-and-gold-2",
       "createdAt": "2026-06-07",
-      "image": "/uploads/img_2540-2.webp",
+      "image": "/uploads/men-s-off-white-and-gold-parantoban-3.webp",
       "inventory": "available",
       "description": "Off-white machine made men's parantoban with gold embroidery.",
       "price_on_inquiry": false,
@@ -1655,7 +1655,7 @@
       "fabric": "Crushed Velvet",
       "price": 280,
       "galleryImages": [
-        "/uploads/img_2339.webp"
+        "/uploads/blue-cheerma-dozi-dress-1.webp"
       ],
       "name": "Blue Cheerma Dozi Dress",
       "slug": "Blue-Cheerma-Dozi-Dress-long",
@@ -1674,7 +1674,7 @@
       ],
       "id": "Blue-Cheerma-Dozi-Dress-long",
       "createdAt": "2026-06-09",
-      "image": "/uploads/img_2339.webp",
+      "image": "/uploads/blue-cheerma-dozi-dress-1.webp",
       "inventory": "sold_out",
       "description": "Long velvet white dress with cheerma dozi detailing",
       "price_on_inquiry": false,
@@ -1685,7 +1685,7 @@
       "fabric": "Crushed Velvet",
       "price": 280,
       "galleryImages": [
-        "/uploads/img_2554.webp"
+        "/uploads/white-cheerma-dozi-long-dress-1.webp"
       ],
       "name": "White Cheerma Dozi Long Dress",
       "slug": "white-cheerma-dozi-dress-long",
@@ -1705,7 +1705,7 @@
       ],
       "id": "white-cheerma-dozi-dress-long",
       "createdAt": "2026-09-06",
-      "image": "/uploads/img_2554.webp",
+      "image": "/uploads/white-cheerma-dozi-long-dress-1.webp",
       "inventory": "sold_out",
       "description": "Long velvet white dress with cheerma dozi detailing",
       "price_on_inquiry": false,
@@ -1716,9 +1716,9 @@
       "fabric": "Banaras",
       "price": 450,
       "galleryImages": [
-        "/uploads/img_1508.webp",
-        "/uploads/img_1510-2.webp",
-        "/uploads/img_1511.webp"
+        "/uploads/short-banaras-red-dress-1.webp",
+        "/uploads/short-banaras-red-dress-2.webp",
+        "/uploads/short-banaras-red-dress-3.webp"
       ],
       "name": "Short Banaras Red Dress",
       "slug": "Short-Banaras-dress",
@@ -1735,7 +1735,7 @@
       ],
       "id": "Short-Banaras-red-dress",
       "createdAt": "2026-07-22",
-      "image": "/uploads/img_1508.webp",
+      "image": "/uploads/short-banaras-red-dress-1.webp",
       "inventory": "sold_out",
       "description": "Red banaras short dress",
       "price_on_inquiry": false,
@@ -1745,8 +1745,8 @@
     {
       "price": 450,
       "galleryImages": [
-        "/uploads/img_2574.webp",
-        "/uploads/img_2575.webp"
+        "/uploads/dark-green-bridal-dress-1.webp",
+        "/uploads/dark-green-bridal-dress-2.webp"
       ],
       "name": "Dark Green Bridal Dress",
       "slug": "dark-green-bridal-dress",
@@ -1762,7 +1762,7 @@
       ],
       "id": "dark-green-bridal-dress",
       "createdAt": "2026-06-13",
-      "image": "/uploads/img_2574.webp",
+      "image": "/uploads/dark-green-bridal-dress-1.webp",
       "inventory": "sold_out",
       "description": "Long dark green bridal dress with cheerma dozi detailing.",
       "price_on_inquiry": false,
@@ -1773,8 +1773,8 @@
       "fabric": "Crushed Velvet",
       "price": 280,
       "galleryImages": [
-        "/uploads/img_2289.webp",
-        "/uploads/img_2297.webp"
+        "/uploads/red-cheerma-dozi-dress-3.webp",
+        "/uploads/red-cheerma-dozi-dress-4.webp"
       ],
       "name": "Red Cheerma Dozi Dress",
       "slug": "Red-long-Cheerma-Dozi-Dress",
@@ -1794,7 +1794,7 @@
       ],
       "id": "Red-long-Cheerma-Dozi-Dress",
       "createdAt": "2026-06-13",
-      "image": "/uploads/img_2289.webp",
+      "image": "/uploads/red-cheerma-dozi-dress-3.webp",
       "inventory": "available",
       "description": "Long red dress with cheerma dozi detailing. ",
       "price_on_inquiry": false,
@@ -1805,8 +1805,8 @@
       "fabric": "Velvet",
       "price": 450,
       "galleryImages": [
-        "/uploads/img_2809.webp",
-        "/uploads/img_2787.webp"
+        "/uploads/burgundy-cheerma-dozi-dress-1.webp",
+        "/uploads/burgundy-cheerma-dozi-dress-2.webp"
       ],
       "name": "Burgundy Cheerma Dozi Dress",
       "slug": "burgundy-cheerma-dozi-dress-short",
@@ -1826,7 +1826,7 @@
       ],
       "id": "burgundy-cheerma-dozi-dress-short",
       "createdAt": "2026-06-15",
-      "image": "/uploads/img_2809.webp",
+      "image": "/uploads/burgundy-cheerma-dozi-dress-1.webp",
       "inventory": "available",
       "description": "Short burgundy cheerma dozi dress with wide-legged pants",
       "price_on_inquiry": false,
@@ -1837,8 +1837,8 @@
       "fabric": "Banaras",
       "price": 550,
       "galleryImages": [
-        "/uploads/img_4012.webp",
-        "/uploads/img_4019.webp"
+        "/uploads/bridal-green-banaras-dress-1.webp",
+        "/uploads/bridal-green-banaras-dress-2.webp"
       ],
       "name": "Bridal Green Banaras Dress",
       "slug": "Bridal-Green-Banaras-Dress",
@@ -1852,7 +1852,7 @@
       ],
       "id": "Bridal-Green-Banaras-Dress",
       "createdAt": "2026-09-06",
-      "image": "/uploads/img_4012.webp",
+      "image": "/uploads/bridal-green-banaras-dress-1.webp",
       "inventory": "available",
       "description": "Bridal green banaras dress ",
       "price_on_inquiry": false,
@@ -1862,8 +1862,8 @@
     {
       "fabric": "Velvet",
       "galleryImages": [
-        "/uploads/img_4025.webp",
-        "/uploads/img_4028.webp"
+        "/uploads/bahar-dress-1.webp",
+        "/uploads/bahar-dress-2.webp"
       ],
       "name": "Bahar Dress",
       "slug": "Bahar-dress-bridal-velvet-cheerma-dozi",
@@ -1873,7 +1873,7 @@
       "department": "women",
       "customerLooks": [
         {
-          "image": "/uploads/5b78c3e0-c9e4-4fcc-b3f7-fc6629023740.jpg",
+          "image": "/uploads/bahar-dress-customer-look-1.jpg",
           "altText": "Our beautiful bride on her Alqa (engagement) day",
           "instagramUrl": "https://www.instagram.com/p/Dd5HAqJJkrn/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA=="
         }
@@ -1888,7 +1888,7 @@
       ],
       "id": "Bahar-dress-bridal-velvet-cheerma-dozi",
       "createdAt": "2026-09-06",
-      "image": "/uploads/img_4025.webp",
+      "image": "/uploads/bahar-dress-1.webp",
       "inventory": null,
       "description": "Bridal velvet dress with 2 layer handmade cheerma dozi work ",
       "price_on_inquiry": true,
@@ -1897,7 +1897,7 @@
     },
     {
       "galleryImages": [
-        "/uploads/img_4044.webp"
+        "/uploads/1-layer-pound-silver-set-1.webp"
       ],
       "name": "1 Layer Pound Silver Set",
       "slug": "1-layer-pound-silver-set",
@@ -1907,7 +1907,7 @@
       ],
       "id": "1-layer-pound-silver-set",
       "createdAt": "2026-09-12",
-      "image": "/uploads/img_4044.webp",
+      "image": "/uploads/1-layer-pound-silver-set-1.webp",
       "inventory": "available",
       "description": "1 Layer nukrah set",
       "price_on_inquiry": true,
@@ -1918,8 +1918,8 @@
       "fabric": "Velvet",
       "price": 450,
       "galleryImages": [
-        "/uploads/img_4064.webp",
-        "/uploads/img_4065.webp"
+        "/uploads/red-bridal-cheerma-dozi-dress-1.webp",
+        "/uploads/red-bridal-cheerma-dozi-dress-2.webp"
       ],
       "name": "Red Bridal Cheerma Dozi Dress 2 ",
       "slug": "red-bridal-cheerma-dozi-silver",
@@ -1932,7 +1932,7 @@
       "department": "women",
       "customerLooks": [
         {
-          "image": "/uploads/screenshot-2026-10-25-at-4.59.47 pm.png",
+          "image": "/uploads/red-bridal-cheerma-dozi-dress-customer-look-1.png",
           "instagramUrl": "https://www.instagram.com/p/DJXv3n8S4K4/?utm_source=ig_web_copy_link&dlrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA=="
         }
       ],
@@ -1942,7 +1942,7 @@
       ],
       "id": "red-bridal-cheerma-dozi-silver",
       "createdAt": "2026-09-12",
-      "image": "/uploads/img_4064.webp",
+      "image": "/uploads/red-bridal-cheerma-dozi-dress-1.webp",
       "inventory": "sold_out",
       "description": "Red bridal cheerma dozi dress",
       "price_on_inquiry": false,
@@ -1952,7 +1952,7 @@
       "fabric": "Thick Georgette",
       "price": 200,
       "galleryImages": [
-        "/uploads/img_4107.webp"
+        "/uploads/white-hazaragi-dress-with-rhinestones-1.webp"
       ],
       "name": "White Hazaragi Dress with Rhinestones",
       "slug": "white-on-white-hazaragi-dress-2",
@@ -1971,7 +1971,7 @@
       ],
       "id": "white-on-white-hazaragi-dress-2",
       "createdAt": "2026-09-14",
-      "image": "/uploads/img_4107.webp",
+      "image": "/uploads/white-hazaragi-dress-with-rhinestones-1.webp",
       "inventory": "available",
       "description": "White Hazaragi dress with rhinestones",
       "price_on_inquiry": false,
@@ -1982,7 +1982,7 @@
     {
       "fabric": "Velvet",
       "galleryImages": [
-        "/uploads/img_4072.webp"
+        "/uploads/bridal-green-cheerma-dozi-1.webp"
       ],
       "name": "Bridal Green Cheerma Dozi ",
       "slug": "bridal-cheerma-dozi-green-long-dress",
@@ -1999,7 +1999,7 @@
       ],
       "id": "bridal-cheerma-dozi-green-long-dress",
       "createdAt": "2026-09-14",
-      "image": "/uploads/img_4072.webp",
+      "image": "/uploads/bridal-green-cheerma-dozi-1.webp",
       "inventory": null,
       "description": "Bridal green dress with gold embroidery",
       "price_on_inquiry": true,
@@ -2010,7 +2010,7 @@
       "fabric": "Gulbakhmal",
       "price": 450,
       "galleryImages": [
-        "/uploads/img_2896.webp"
+        "/uploads/gulbakhmal-short-dress-1.webp"
       ],
       "name": "Gulbakhmal Short Dress",
       "slug": "gulbakhmal-short-dress-teal",
@@ -2023,7 +2023,7 @@
       "department": "women",
       "id": "gulbakhmal-short-dress-teal",
       "createdAt": "2026-09-16",
-      "image": "/uploads/img_2896.webp",
+      "image": "/uploads/gulbakhmal-short-dress-1.webp",
       "inventory": "available",
       "description": "Gulbakhmal short dress with cheerma embroidery and zari detailing ",
       "price_on_inquiry": false,
@@ -2033,7 +2033,7 @@
       "fabric": "Gul-e-bakhmal",
       "price": 450,
       "galleryImages": [
-        "/uploads/img_2937.webp"
+        "/uploads/blue-kochi-dress-1.webp"
       ],
       "name": "Blue Kochi Dress",
       "slug": "kochi-gul-e-bakhmal-dress-blue",
@@ -2051,7 +2051,7 @@
       ],
       "id": "kochi-gul-e-bakhmal-dress-blue",
       "createdAt": "2026-09-17",
-      "image": "/uploads/img_2937.webp",
+      "image": "/uploads/blue-kochi-dress-1.webp",
       "inventory": "available",
       "description": "Gul-e-bakhmal kochi dress with cheerma detailing.",
       "price_on_inquiry": false,
@@ -2062,7 +2062,7 @@
       "fabric": "Crushed Velvet",
       "price": 450,
       "galleryImages": [
-        "/uploads/img_2969.webp"
+        "/uploads/short-white-cheerma-dozi-dress-1.webp"
       ],
       "name": "Short White Cheerma Dozi Dress",
       "slug": "short-white-cheerma-dozi-dress",
@@ -2072,7 +2072,7 @@
       ],
       "id": "short-white-cheerma-dozi-dress",
       "createdAt": "2026-09-17",
-      "image": "/uploads/img_2969.webp",
+      "image": "/uploads/short-white-cheerma-dozi-dress-1.webp",
       "inventory": "available",
       "description": "Short cheerma dozi dress with wide-legged pants",
       "price_on_inquiry": false,
@@ -2083,7 +2083,7 @@
       "fabric": "Crushed velvet ",
       "price": 380,
       "galleryImages": [
-        "/uploads/img_4225.jpg"
+        "/uploads/pink-gulabatoon-dress-1.jpg"
       ],
       "name": "Pink Gulabatoon Dress",
       "slug": "pink-gulabatoon-short-dress",
@@ -2098,7 +2098,7 @@
       "customerLooks": [
         {
           "instagramUrl": "https://www.instagram.com/p/DdhiTjvEupj/?img_index=1",
-          "image": "/uploads/img_5063.jpg"
+          "image": "/uploads/pink-gulabatoon-dress-customer-look-1.jpg"
         }
       ],
       "tags": [
@@ -2106,7 +2106,7 @@
       ],
       "id": "pink-gulabatoon-short-dress",
       "createdAt": "2026-09-26",
-      "image": "/uploads/img_4225.jpg",
+      "image": "/uploads/pink-gulabatoon-dress-1.jpg",
       "inventory": "sold_out",
       "description": "Beautiful short dress with gulabatoon embroidery and wide-legged pants. ",
       "price_on_inquiry": false,
@@ -2116,7 +2116,7 @@
       "fabric": "Crushed Velvet ",
       "price": 380,
       "galleryImages": [
-        "/uploads/img_4216.jpg"
+        "/uploads/blue-gulabatoon-dress-1.jpg"
       ],
       "name": "Blue Gulabatoon Dress",
       "slug": "blue-gulabatoon-short-dress",
@@ -2127,7 +2127,7 @@
       "department": "women",
       "customerLooks": [
         {
-          "image": "/uploads/screenshot-2026-10-25-at-5.08.40 pm.png",
+          "image": "/uploads/blue-gulabatoon-dress-customer-look-1.png",
           "instagramUrl": "https://www.instagram.com/p/DKvXLL3yl3N/?utm_source=ig_web_copy_link&vrfl=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA=="
         }
       ],
@@ -2136,7 +2136,7 @@
       ],
       "id": "blue-gulabatoon-short-dress",
       "createdAt": "2026-09-26",
-      "image": "/uploads/img_4216.jpg",
+      "image": "/uploads/blue-gulabatoon-dress-1.jpg",
       "inventory": "sold_out",
       "description": "Beautiful short dress with gulabatoon embroidery and wide-legged pants.\n\n",
       "price_on_inquiry": false,
@@ -2146,8 +2146,8 @@
     {
       "fabric": "Banaras",
       "galleryImages": [
-        "/uploads/img_4416.jpg",
-        "/uploads/img_4421.jpg"
+        "/uploads/mursal-bridal-dress-1.jpg",
+        "/uploads/mursal-bridal-dress-2.jpg"
       ],
       "name": "Mursal Bridal Dress ",
       "slug": "mursal-bridal-green-banaras-dress",
@@ -2164,7 +2164,7 @@
       ],
       "id": "mursal-bridal-green-banaras-dress",
       "createdAt": "2026-10-25",
-      "image": "/uploads/img_4416.jpg",
+      "image": "/uploads/mursal-bridal-dress-1.jpg",
       "inventory": "available",
       "description": "Beautiful bridal Nikkah dress with matching men's vest ",
       "price_on_inquiry": true,
