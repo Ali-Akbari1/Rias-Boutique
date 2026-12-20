@@ -2,6 +2,7 @@ import { resolveCanonicalPath, toCanonicalUrl, SITE_URL } from "@/features/navig
 import { getProductById, getProductBySlug, hasDisplayPrice, type Product } from "@/features/catalog/data/products";
 import { getClientCommerceConfig } from "@/lib/commerce-config";
 import { faqItems, getInstagramProfileUrl, getStorePickupDetails } from "@/features/store/data/store-content";
+import { getStyleProducts, getStylePageByPath, type StylePage } from "@/features/catalog/data/style-pages";
 
 const DEFAULT_TITLE = "Ria's Boutique | Afghan Clothing, Afghan Dresses, Afghan Boutique in Canada";
 const DEFAULT_DESCRIPTION =
@@ -306,10 +307,13 @@ const buildProductSchema = (product: Product, canonicalUrl: string): JsonLdNode 
   };
 };
 
-const buildFaqSchema = (): JsonLdNode => ({
+const buildFaqSchema = (
+  items: Array<{ question: string; answer: string }> = faqItems,
+  id = `${SITE_URL}/faq#faq`,
+): JsonLdNode => ({
   "@type": "FAQPage",
-  "@id": `${SITE_URL}/faq#faq`,
-  mainEntity: faqItems.map((item) => ({
+  "@id": id,
+  mainEntity: items.map((item) => ({
     "@type": "Question",
     name: item.question,
     acceptedAnswer: {
@@ -317,6 +321,24 @@ const buildFaqSchema = (): JsonLdNode => ({
       text: item.answer,
     },
   })),
+});
+
+const buildStyleCollectionSchema = (page: StylePage, canonicalUrl: string): JsonLdNode => ({
+  "@type": "CollectionPage",
+  "@id": `${canonicalUrl}#collection`,
+  url: canonicalUrl,
+  name: page.heading,
+  description: page.metaDescription,
+  isPartOf: { "@id": WEBSITE_ID },
+  mainEntity: {
+    "@type": "ItemList",
+    itemListElement: getStyleProducts(page).map((product, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      url: `${SITE_URL}/products/${encodeURIComponent(product.id)}`,
+      name: product.name,
+    })),
+  },
 });
 
 const departmentLabel = (department: string | undefined) => {
@@ -338,6 +360,7 @@ const buildBreadcrumbSchema = (
   product?: Product,
 ): JsonLdNode | null => {
   const items: Array<{ name: string; item: string }> = [{ name: "Home", item: `${SITE_URL}/` }];
+  const stylePage = getStylePageByPath(canonicalPath);
 
   if (canonicalPath.startsWith("/collection")) {
     items.push({ name: "Collection", item: `${SITE_URL}/collection` });
@@ -353,6 +376,9 @@ const buildBreadcrumbSchema = (
     items.push({ name: "FAQ", item: canonicalUrl });
   } else if (canonicalPath === "/location") {
     items.push({ name: "Location", item: canonicalUrl });
+  } else if (stylePage) {
+    items.push({ name: "Collection", item: `${SITE_URL}/collection` });
+    items.push({ name: stylePage.navLabel, item: canonicalUrl });
   } else if (canonicalPath.startsWith("/products/")) {
     items.push({ name: "Collection", item: `${SITE_URL}/collection` });
     if (product?.department) {
@@ -451,6 +477,11 @@ const getMetadataForCanonicalPath = (canonicalPath: string) => {
     };
   }
 
+  const stylePage = getStylePageByPath(canonicalPath);
+  if (stylePage) {
+    return { title: stylePage.title, description: stylePage.metaDescription };
+  }
+
   if (canonicalPath.startsWith("/products/")) {
     const product = findProductForPath(canonicalPath);
     if (product) {
@@ -509,6 +540,12 @@ export const buildRouteHead = (pathname: string, search = ""): RouteHead => {
   if (canonicalPath === "/faq") {
     schemaGraph.push(buildFaqSchema());
   }
+  const stylePage = getStylePageByPath(canonicalPath);
+  if (stylePage) {
+    schemaGraph.push(buildStyleCollectionSchema(stylePage, canonicalUrl));
+    schemaGraph.push(buildFaqSchema(stylePage.faqs, `${canonicalUrl}#faq`));
+  }
+  const styleLeadImage = stylePage ? getStyleProducts(stylePage)[0]?.image : undefined;
   const breadcrumbSchema = buildBreadcrumbSchema(canonicalPath, canonicalUrl, product);
   if (breadcrumbSchema) {
     schemaGraph.push(breadcrumbSchema);
@@ -520,8 +557,12 @@ export const buildRouteHead = (pathname: string, search = ""): RouteHead => {
     title: metadata.title,
     description: metadata.description,
     ogType: isProductPage ? "product" : "website",
-    ogImage: toAbsoluteUrl(product?.image || STORE_LOGO_PATH),
-    ogImageAlt: product ? normalizeDescription(product.name) : "Ria's Boutique Afghan clothing collection",
+    ogImage: toAbsoluteUrl(product?.image || styleLeadImage || STORE_LOGO_PATH),
+    ogImageAlt: product
+      ? normalizeDescription(product.name)
+      : stylePage
+        ? `${stylePage.heading} at Ria's Boutique`
+        : "Ria's Boutique Afghan clothing collection",
     product,
     jsonLd: {
       "@context": "https://schema.org",

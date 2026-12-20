@@ -2601,7 +2601,7 @@
     <g:image_link>https://www.riasboutique.com/uploads/img_4012.webp</g:image_link>
     <g:additional_image_link>https://www.riasboutique.com/uploads/img_4019.webp</g:additional_image_link>
     <g:availability>in_stock</g:availability>
-    <g:price>500.00 CAD</g:price>
+    <g:price>550.00 CAD</g:price>
     <g:condition>new</g:condition>
     <g:brand>Ria&apos;s Boutique</g:brand>
     <g:identifier_exists>no</g:identifier_exists>
@@ -2792,6 +2792,181 @@
       <g:service>Standard</g:service>
       <g:price>40.00 CAD</g:price>
     </g:shipping>
+  </item>
+  <item>
+    <g:id>pink-gulabatoon-short-dress-large-pink</g:id>
+    <g:item_group_id>pink-gulabatoon-short-dress</g:item_group_id>
+    <title>Pink Gulabatoon Dress</title>
+    <description>Beautiful short dress with gulabatoon embroidery and wide-legged pants.</description>
+    <link>https://www.riasboutique.com/products/pink-gulabatoon-short-dress</link>
+    <g:image_link>https://www.riasboutique.com/uploads/img_4225.jpg</g:image_link>
+    <g:availability>out_of_stock</g:availability>
+    <g:price>380.00 CAD</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Ria&apos;s Boutique</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Party Wear</g:product_type>
+    <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
+    <g:gender>female</g:gender>
+    <g:age_group>adult</g:age_group>
+    <g:shipping>
+      <g:country>CA</g:country>
+      <g:service>Standard</g:service>
+      <g:price>30.00 CAD</g:price>
+    </g:shipping>
+    <g:shipping>
+      <g:country>US</g:country>
+      <g:service>Standard</g:service>
+      <g:price>40.00 CAD</g:price>
+    </g:shipping>
+    <g:color>Pink</g:color>
+    <g:size>Large</g:size>
+  </item>
+  <item>
+    <g:id>blue-gulabatoon-short-dress-small-default</g:id>
+    <g:item_group_id>blue-gulabatoon-short-dress</g:item_group_id>
+    <title>Blue Gulabatoon Dress</title>
+    <description>Beautiful short dress with gulabatoon embroidery and wide-legged pants.</description>
+    <link>https://www.riasboutique.com/products/blue-gulabatoon-short-dress</link>
+    <g:image_link>https://www.riasboutique.com/uploads/img_4216.jpg</g:image_link>
+    <g:availability>out_of_stock</g:availability>
+    <g:price>380.00 CAD</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Ria&apos;s Boutique</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Party Wear</g:product_type>
+    <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
+    <g:gender>female</g:gender>
+    <g:age_group>adult</g:age_group>
+    <g:shipping>
+      <g:country>CA</g:country>
+      <g:service>Standard</g:service>
+      <g:price>30.00 CAD</g:price>
+    </g:shipping>
+    <g:shipping>
+      <g:country>US</g:country>
+      <g:service>Standard</g:service>
+      <g:price>40.00 CAD</g:price>
+    </g:shipping>
+    <g:size>Small</g:size>
+  </item>
+  <item>
+    <g:id>Lilimitten-Black-Short-Dress-medium-black</g:id>
+    <g:item_group_id>Lilimitten-Black-Short-Dress</g:item_group_id>
+    <title>Lilimitten Black Short Dress</title>
+    <description>Shor lilimitten dress with cheerms detailing.</description>
+    <link>https://www.riasboutique.com/products/Lilimitten-Black-Short-Dress</link>
+    <g:image_link>https://www.riasboutique.com/uploads/img_4435.png</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>325.00 CAD</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Ria&apos;s Boutique</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Party Wear</g:product_type>
+    <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
+    <g:gender>female</g:gender>
+    <g:age_group>adult</g:age_group>
+    <g:shipping>
+      <g:country>CA</g:country>
+      <g:service>Standard</g:service>
+      <g:price>30.00 CAD</g:price>
+    </g:shipping>
+    <g:shipping>
+      <g:country>US</g:country>
+      <g:service>Standard</g:service>
+      <g:price>40.00 CAD</g:price>
+    </g:shipping>
+    <g:color>Black</g:color>
+    <g:size>Medium</g:size>
+  </item>
+  <item>
+    <g:id>teal-hazaragi-dress-rhinestones-small-teal</g:id>
+    <g:item_group_id>teal-hazaragi-dress-rhinestones</g:item_group_id>
+    <title>Teal Hazaragi Dress</title>
+    <description>Teal hazaragi dress with rhinestones</description>
+    <link>https://www.riasboutique.com/products/teal-hazaragi-dress-rhinestones</link>
+    <g:image_link>https://www.riasboutique.com/uploads/fc42ef05-cb25-470a-aa9a-2da6ca4cd9f3.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>200.00 CAD</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Ria&apos;s Boutique</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Party Wear</g:product_type>
+    <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
+    <g:gender>female</g:gender>
+    <g:age_group>adult</g:age_group>
+    <g:shipping>
+      <g:country>CA</g:country>
+      <g:service>Standard</g:service>
+      <g:price>30.00 CAD</g:price>
+    </g:shipping>
+    <g:shipping>
+      <g:country>US</g:country>
+      <g:service>Standard</g:service>
+      <g:price>40.00 CAD</g:price>
+    </g:shipping>
+    <g:color>Teal</g:color>
+    <g:size>Small</g:size>
+  </item>
+  <item>
+    <g:id>satin-dress-short-purple-medium-purple</g:id>
+    <g:item_group_id>satin-dress-short-purple</g:item_group_id>
+    <title>Satin Dress 1</title>
+    <description>Satin dress with mirror work</description>
+    <link>https://www.riasboutique.com/products/satin-dress-short-purple</link>
+    <g:image_link>https://www.riasboutique.com/uploads/img_4251-2.jpg</g:image_link>
+    <g:additional_image_link>https://www.riasboutique.com/uploads/img_4445.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.riasboutique.com/uploads/img_4446.jpg</g:additional_image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>300.00 CAD</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Ria&apos;s Boutique</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Party Wear</g:product_type>
+    <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
+    <g:gender>female</g:gender>
+    <g:age_group>adult</g:age_group>
+    <g:shipping>
+      <g:country>CA</g:country>
+      <g:service>Standard</g:service>
+      <g:price>30.00 CAD</g:price>
+    </g:shipping>
+    <g:shipping>
+      <g:country>US</g:country>
+      <g:service>Standard</g:service>
+      <g:price>40.00 CAD</g:price>
+    </g:shipping>
+    <g:color>Purple</g:color>
+    <g:size>Medium</g:size>
+  </item>
+  <item>
+    <g:id>purple-cheerma-dozi-dress-medium-purple</g:id>
+    <g:item_group_id>purple-cheerma-dozi-dress</g:item_group_id>
+    <title>Purple Cheerma Dozi Dress</title>
+    <description>Purple velvet dress with cheerma detailing</description>
+    <link>https://www.riasboutique.com/products/purple-cheerma-dozi-dress</link>
+    <g:image_link>https://www.riasboutique.com/uploads/img_5164.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>380.00 CAD</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Ria&apos;s Boutique</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Party Wear</g:product_type>
+    <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
+    <g:gender>female</g:gender>
+    <g:age_group>adult</g:age_group>
+    <g:shipping>
+      <g:country>CA</g:country>
+      <g:service>Standard</g:service>
+      <g:price>30.00 CAD</g:price>
+    </g:shipping>
+    <g:shipping>
+      <g:country>US</g:country>
+      <g:service>Standard</g:service>
+      <g:price>40.00 CAD</g:price>
+    </g:shipping>
+    <g:color>Purple</g:color>
+    <g:size>Medium</g:size>
   </item>
 </channel>
 </rss>

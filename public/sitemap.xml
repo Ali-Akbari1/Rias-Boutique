@@ -41,6 +41,36 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://www.riasboutique.com/afghan-bridal-dresses</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/cheerma-dozi-dresses</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/banaras-dresses</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/hazaragi-dresses</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/gulabatoon-dresses</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/mens-perahan-tunban</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.riasboutique.com/products/Burgundy-Bridal-Dress</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -80,7 +110,7 @@
     <loc>https://www.riasboutique.com/products/Black-Gulabatoon-dress</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-02-17</lastmod>
+    <lastmod>2026-10-29</lastmod>
   </url>
   <url>
     <loc>https://www.riasboutique.com/products/White-cheerma-white</loc>
@@ -92,7 +122,7 @@
     <loc>https://www.riasboutique.com/products/Cheerma-dozi-3-piece</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-02-18</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://www.riasboutique.com/products/pink-banaras-dress</loc>
@@ -453,5 +483,53 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <lastmod>2026-09-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/products/pink-gulabatoon-short-dress</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-09-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/products/blue-gulabatoon-short-dress</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-09-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/products/mursal-bridal-green-banaras-dress</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-10-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/products/Lilimitten-Black-Short-Dress</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-10-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/products/teal-hazaragi-dress-rhinestones</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-10-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/products/satin-dress-short-purple</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-10-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/products/Alya-dress-pink-kochi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.riasboutique.com/products/purple-cheerma-dozi-dress</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>
