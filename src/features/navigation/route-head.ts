@@ -69,13 +69,19 @@ const toAbsoluteUrl = (value: string) => {
 
 
 const normalizeDescription = (value: string) => value.replace(/\s+/g, " ").trim();
-const toMetaDescription = (value: string) => {
+export const toMetaDescription = (value: string) => {
   const normalized = normalizeDescription(value);
   if (!normalized) {
     return "";
   }
   if (normalized.length <= 160) {
     return normalized;
+  }
+  // Product descriptions lead with a short summary paragraph; use it whole when it fits
+  // instead of cutting the full text mid-sentence.
+  const firstParagraph = normalizeDescription(value.split(/\n\s*\n/)[0] ?? "");
+  if (firstParagraph && firstParagraph.length <= 160) {
+    return firstParagraph;
   }
   return `${normalized.slice(0, 157).trimEnd()}...`;
 };
