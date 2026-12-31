@@ -97,3 +97,4 @@ store_code	id	availability	price
 16335217184145401742	teal-hazaragi-dress-rhinestones-small-teal	in_stock	200.00 CAD
 16335217184145401742	satin-dress-short-purple-medium-purple	in_stock	300.00 CAD
 16335217184145401742	purple-cheerma-dozi-dress-medium-purple	in_stock	380.00 CAD
+16335217184145401742	pink-lilimitten-cheerma-dozi-dress-medium-pink	in_stock	280.00 CAD

@@ -2968,5 +2968,34 @@
     <g:color>Purple</g:color>
     <g:size>Medium</g:size>
   </item>
+  <item>
+    <g:id>pink-lilimitten-cheerma-dozi-dress-medium-pink</g:id>
+    <g:item_group_id>pink-lilimitten-cheerma-dozi-dress</g:item_group_id>
+    <title>Lilimitten Dress</title>
+    <description>Beautiful lilimitten dress with cheerma detailing</description>
+    <link>https://www.riasboutique.com/products/pink-lilimitten-cheerma-dozi-dress</link>
+    <g:image_link>https://www.riasboutique.com/uploads/img_5181.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>280.00 CAD</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Ria&apos;s Boutique</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Party Wear</g:product_type>
+    <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
+    <g:gender>female</g:gender>
+    <g:age_group>adult</g:age_group>
+    <g:shipping>
+      <g:country>CA</g:country>
+      <g:service>Standard</g:service>
+      <g:price>30.00 CAD</g:price>
+    </g:shipping>
+    <g:shipping>
+      <g:country>US</g:country>
+      <g:service>Standard</g:service>
+      <g:price>40.00 CAD</g:price>
+    </g:shipping>
+    <g:color>Pink</g:color>
+    <g:size>Medium</g:size>
+  </item>
 </channel>
 </rss>
