@@ -41,7 +41,7 @@ Ria's Boutique specializes in traditional Afghan styles such as cheerma dozi (ha
 - [Black Velvet Gulabatoon Dress](https://www.riasboutique.com/products/Black-Gulabatoon-dress): CA$380.00, in stock, Party Wear, Velvet. Black velvet dress with wide-leg pants, featuring gulabatoon detailing.
 - [White Velvet Cheerma Dress](https://www.riasboutique.com/products/White-cheerma-white): CA$400.00, in stock, Party Wear, Velvet. White velvet dress with wide-leg pants, featuring handmade silver cheerma.
 - [Dark Blue Chapan](https://www.riasboutique.com/products/Chapan-blue-gulabatoon): CA$200.00, in stock, Party Wear, Velvet. Dark blue chapan with gulabatoon detailing.
-- [Lilac Gulabatoon Dress](https://www.riasboutique.com/products/Lilac-purple-gulabatoon%20dress): CA$400.00, in stock, Party Wear, Velvet. Long lilac dress with gulabatoon detailing.
+- [Lilac Gulabatoon Dress](https://www.riasboutique.com/products/lilac-purple-gulabatoon-dress): CA$400.00, in stock, Party Wear, Velvet. Long lilac dress with gulabatoon detailing.
 - [Burgundy 3 Piece Suit](https://www.riasboutique.com/products/burgundy-punjabi-3-piece-suit): CA$250.00, in stock, Party Wear, Velvet. 3 piece velvet suit with gulabatoon detailing
 - [Red Cheerma Dozi Dress](https://www.riasboutique.com/products/Red-long-Cheerma-Dozi-Dress): CA$280.00, in stock, Party Wear, Crushed Velvet. Long red dress with cheerma dozi detailing.
 - [Burgundy Cheerma Dozi Dress](https://www.riasboutique.com/products/burgundy-cheerma-dozi-dress-short): CA$450.00, in stock, Party Wear, Velvet. Short burgundy cheerma dozi dress with wide-legged pants
@@ -58,6 +58,7 @@ Ria's Boutique specializes in traditional Afghan styles such as cheerma dozi (ha
 - [Satin Dress 1](https://www.riasboutique.com/products/satin-dress-short-purple): CA$300.00, in stock, Party Wear, Satin. Satin dress with mirror work
 - [Alya dress](https://www.riasboutique.com/products/Alya-dress-pink-kochi): price on request, in stock, Bridal, Gul-e-bakhmal. Beautiful pink kochi dress with cheerma detailing
 - [Purple Cheerma Dozi Dress](https://www.riasboutique.com/products/purple-cheerma-dozi-dress): CA$380.00, in stock, Party Wear, velvet. Purple velvet dress with cheerma detailing
+- [Lilimitten Dress](https://www.riasboutique.com/products/pink-lilimitten-cheerma-dozi-dress): CA$280.00, in stock, Party Wear, Lilimitten. Beautiful lilimitten dress with cheerma detailing
 - [Burgundy Bridal Dress](https://www.riasboutique.com/products/Burgundy-Bridal-Dress): CA$450.00, sold out, Bridal, Velvet. 3 Piece Burgundy Bridal Dress
 - [Green Bridal Dress](https://www.riasboutique.com/products/Green-Bridal-Dress): CA$550.00, sold out, Bridal, Banaras. Green bridal banaras dress with handmade cheerma
 - [Blue Long Cheerma Dozi Dress](https://www.riasboutique.com/products/Blue-Cheerma-Dozi): CA$400.00, sold out, Party Wear, Velvet. Long blue handmade cheerma dozi dress. 2 piece: Dress and chadar
@@ -70,7 +71,7 @@ Ria's Boutique specializes in traditional Afghan styles such as cheerma dozi (ha
 - [Purple Banaras Dress](https://www.riasboutique.com/products/Purple-Banaras-Dress): CA$450.00, sold out, Party Wear, Banaras. Purple banaras dress with kochi pants and beautiful beaded scarf
 - [Red Bridal Cheerma Dozi Dress](https://www.riasboutique.com/products/red-gharara-bridal-dress): CA$450.00, sold out, Bridal, Velvet. Bridal red velvet dress with wide-legged pants and beautiful beaded scarf.
 - [Burgundy Banaras Dress](https://www.riasboutique.com/products/Burgundy-Banaras-Dress): CA$450.00, sold out, Party Wear, Banaras. Burgundy banaras dress with kochi pants and heavy embroidered scarf.
-- [Burgundy Bridal Dress with Mens Vest](https://www.riasboutique.com/products/Burgundy-bridal-dress): CA$650.00, sold out, Bridal, Velvet with handmade cheerma detailing.. Bridal burgundy dress with handmade cheerma and matching men's vest.
+- [Burgundy Bridal Dress with Mens Vest](https://www.riasboutique.com/products/burgundy-bridal-dress-with-mens-vest): CA$650.00, sold out, Bridal, Velvet with handmade cheerma detailing.. Bridal burgundy dress with handmade cheerma and matching men's vest.
 - [Hazaragi Dress Sage Green](https://www.riasboutique.com/products/hazaragi-dress-sage-green): CA$180.00, sold out, Party Wear, Hazaragi (Du-Domina). 3 pieces Hazaragi Dress in Sage Green
 - [Green Hazaragi Dress](https://www.riasboutique.com/products/green-hazaragi-dress): CA$225.00, sold out, Party Wear, Georgette. Mustard green long dress with white scarf.
 - [Baby Blue Hazaragi Dress](https://www.riasboutique.com/products/baby-blue-du-domina): CA$180.00, sold out, Party Wear, Du-domina. Baby blue Hazaragi dress
