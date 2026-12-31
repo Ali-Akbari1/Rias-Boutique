@@ -23,6 +23,7 @@ interface ZoomableImageDialogProps {
 }
 
 const MIN_ZOOM = 1;
+const DEFAULT_ZOOM = 2.5;
 const MAX_ZOOM = 4;
 const ZOOM_STEP = 0.25;
 const WHEEL_ZOOM_SENSITIVITY = 0.0018;
@@ -83,9 +84,8 @@ const ZoomableImageDialog = ({ src, images, initialIndex, alt, title, children }
   const safeInitialIndex = clampIndex(baseInitialIndex, resolvedCount);
 
   const [open, setOpen] = useState(false);
-  const [imageAspectRatio, setImageAspectRatio] = useState(1);
   const [transform, setTransform] = useState<TransformState>({
-    zoom: MIN_ZOOM,
+    zoom: DEFAULT_ZOOM,
     x: 0,
     y: 0,
   });
@@ -99,7 +99,7 @@ const ZoomableImageDialog = ({ src, images, initialIndex, alt, title, children }
   const clickIntentRef = useRef<{ pointerId: number; start: PointerPosition } | null>(null);
   const didPointerMoveRef = useRef(false);
   const transformRef = useRef<TransformState>({
-    zoom: MIN_ZOOM,
+    zoom: DEFAULT_ZOOM,
     x: 0,
     y: 0,
   });
@@ -123,7 +123,7 @@ const ZoomableImageDialog = ({ src, images, initialIndex, alt, title, children }
 
   useEffect(() => {
     if (!open) {
-      setTransform({ zoom: MIN_ZOOM, x: 0, y: 0 });
+      setTransform({ zoom: DEFAULT_ZOOM, x: 0, y: 0 });
       pointersRef.current.clear();
       dragRef.current = null;
       pinchRef.current = null;
@@ -132,7 +132,7 @@ const ZoomableImageDialog = ({ src, images, initialIndex, alt, title, children }
       return;
     }
 
-    setTransform({ zoom: MIN_ZOOM, x: 0, y: 0 });
+    setTransform({ zoom: DEFAULT_ZOOM, x: 0, y: 0 });
     pointersRef.current.clear();
     dragRef.current = null;
     pinchRef.current = null;
@@ -409,15 +409,9 @@ const ZoomableImageDialog = ({ src, images, initialIndex, alt, title, children }
   };
 
   const handleImageLoad = (event: SyntheticEvent<HTMLImageElement>) => {
-    const image = event.currentTarget;
-    if (image.naturalWidth > 0 && image.naturalHeight > 0) {
-      setImageAspectRatio(image.naturalWidth / image.naturalHeight);
-    }
-    updateTransform((current) => current);
+    updateTransform((current) => ({ ...current, y: getPanLimits(current.zoom).maxY }));
   };
 
-  const isPortrait = imageAspectRatio > 0 && imageAspectRatio < 0.95;
-  const dialogMaxWidthClass = isPortrait ? "max-w-[44rem]" : "max-w-6xl";
   const interactionHint =
     transform.zoom > MIN_ZOOM
       ? "Drag to pan."
@@ -432,7 +426,7 @@ const ZoomableImageDialog = ({ src, images, initialIndex, alt, title, children }
       <DialogContent
         hideCloseButton
         onOpenAutoFocus={(event) => event.preventDefault()}
-        className={`flex h-[92dvh] max-h-[92dvh] w-[96vw] ${dialogMaxWidthClass} flex-col gap-2 overflow-hidden border-border/60 bg-background/95 p-2 sm:p-3`}
+        className="flex h-dvh max-h-dvh w-screen max-w-none flex-col gap-2 overflow-hidden rounded-none border-0 bg-background p-2 sm:p-3"
         style={{
           left: "50%",
           top: "50%",
