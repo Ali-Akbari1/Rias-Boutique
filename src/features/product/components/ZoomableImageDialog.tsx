@@ -7,7 +7,6 @@ import {
   type PointerEvent,
   type ReactNode,
   type SyntheticEvent,
-  type WheelEvent,
 } from "react";
 import { ChevronLeft, ChevronRight, RotateCcw, X, ZoomIn, ZoomOut } from "lucide-react";
 import { Button } from "@/shared/ui/button";
@@ -26,7 +25,6 @@ const MIN_ZOOM = 1;
 const DEFAULT_ZOOM = 2.5;
 const MAX_ZOOM = 4;
 const ZOOM_STEP = 0.25;
-const WHEEL_ZOOM_SENSITIVITY = 0.0018;
 
 const clampZoom = (value: number) => Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, value));
 const clampValue = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
@@ -266,19 +264,6 @@ const ZoomableImageDialog = ({ src, images, initialIndex, alt, title, children }
     zoomAtPoint(nextZoom, toLocalPoint(event.clientX, event.clientY));
   };
 
-  const handleWheel = (event: WheelEvent<HTMLDivElement>) => {
-    event.preventDefault();
-
-    const current = transformRef.current;
-    const zoomFactor = Math.exp(-event.deltaY * WHEEL_ZOOM_SENSITIVITY);
-    const nextZoom = clampZoom(current.zoom * zoomFactor);
-    if (!Number.isFinite(nextZoom) || nextZoom === current.zoom) {
-      return;
-    }
-
-    zoomAtPoint(nextZoom, toLocalPoint(event.clientX, event.clientY));
-  };
-
   const handlePointerDown = (event: PointerEvent<HTMLDivElement>) => {
     event.currentTarget.setPointerCapture(event.pointerId);
     const pointer = toLocalPoint(event.clientX, event.clientY);
@@ -416,8 +401,8 @@ const ZoomableImageDialog = ({ src, images, initialIndex, alt, title, children }
     transform.zoom > MIN_ZOOM
       ? "Drag to pan."
       : hasMultipleImages
-        ? "Use arrows to browse. Pinch, scroll, or use controls to zoom."
-        : "Pinch, scroll, or use controls to zoom.";
+        ? "Use arrows to browse. Pinch or use controls to zoom."
+        : "Pinch or use controls to zoom.";
   const imagePositionLabel = hasMultipleImages ? `Image ${activeIndex + 1} of ${resolvedCount}` : "";
 
   return (
@@ -471,7 +456,6 @@ const ZoomableImageDialog = ({ src, images, initialIndex, alt, title, children }
         <div
           ref={viewportRef}
           className={`min-h-0 flex-1 overflow-hidden rounded-md border border-border/60 bg-muted/40 touch-none ${transform.zoom > MIN_ZOOM ? "cursor-grab active:cursor-grabbing" : "cursor-zoom-in"}`}
-          onWheel={handleWheel}
           onPointerDown={handlePointerDown}
           onPointerMove={handlePointerMove}
           onPointerUp={handlePointerEnd}
